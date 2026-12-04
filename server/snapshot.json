@@ -4,8 +4,11 @@
     "detail_url": "https://www.thessalonikiguide.gr/tainia/ovolos-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/12/ovolos-120x180.jpg",
     "imdb": "",
-    "genres": [],
-    "year": "",
+    "genres": [
+      "Δραματική",
+      "Ελληνική Ταινία"
+    ],
+    "year": "2026",
     "description": "Ελλάδα της οικονομικής κρίσης, 2014. Πέντε απολυμένοι συνάδελφοι, ένα κερδισμένο Τζόκερ. Έξι αριθμοί που άλλαξαν τις ζωές τους για πάντα. Τύχη ή κατάρα; Σε ποιον ανήκουν τα κέρδη ενός Τζόκερ; Σε εκείνον που δίνει τα νούμερα ή σε εκείνον που το καταθέτει; Σε μια κοινωνία η οποία διαλύεται, το χρήμα γίνεται ο απόλυτος καταλύτης ξεγυμνώνοντας προθέσεις, σαμποτάροντας συναισθήματα και μετατρέποντας τη φιλία σε πεδίο μάχης.",
     "cast": "Πάνος Βλάχος, Βάλια Παπακωνσταντίνου, Βιργινία Ταμπαροπούλου, Μαρία Οικονόμου, Κωνσταντίνος Μπιμπής, Έφη Γούση, Κώστας Αρζόγλου, Λεωνίδας Κακούρης, Στεφανία Γουλιώτη, Γιωργής Τσουρής, Παναγιώτης Μπουγιούρης, Αλέξανδρος Ιωαννίδης, Χρήστος Κάλοου, Γιώργος Γαρνάβος, Στάθης Γκάτσης, Ανδρέας Ανδρεόπουλος, Νίκος Αναστασόπουλος, Γεράσιμος Σοφιανός, Γιώργος Σαμαράς, Κώστας Καραθωμάς, Αποστόλης Νταβάκος, Νίκος Παντελίδης",
     "director": "Κώστας Χαραλάμπους",
@@ -1267,7 +1270,7 @@
     "title": "Βεεμωθ! (Behemoth!)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/behemoth-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/behemoth-2026-120x180.jpg",
-    "imdb": "124",
+    "imdb": "7,1",
     "genres": [
       "Δραματική"
     ],
@@ -1496,7 +1499,7 @@
     "title": "Άγρια Νύχτα 2 (Violent Night 2)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/agria-nyxta-2-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/Agria-nyxta-2-120x180.jpg",
-    "imdb": "",
+    "imdb": "6,8",
     "genres": [
       "Δράσης",
       "Μαύρη Κωμωδία",
@@ -1842,7 +1845,7 @@
     "title": "Το Μαγεμένο Βασίλειο του Χεξ (Hexed)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/magemeno-vasileio-toy-hex-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/to-magemeno-vasileio-tou-hex-120x180.jpg",
-    "imdb": "6",
+    "imdb": "6,6",
     "genres": [
       "Ενηλικίωσης: Coming of Age",
       "Κινούμενα Σχέδια",
@@ -2314,7 +2317,7 @@
     "title": "Το Σόι της Συμφοράς (Focker-in-Law)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/to-soi-tis-symforas-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/to-soi-tis-symforas-120x180.jpg",
-    "imdb": "6,1",
+    "imdb": "6,3",
     "genres": [
       "Κωμωδία"
     ],
@@ -2618,7 +2621,7 @@
     "title": "Μπορείς να Δεις τα Πάντα (You Can See Everything)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/mporeis-na-deis-ta-panta-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/mporeis-na-deis-ta-panta-120x180.jpg",
-    "imdb": "8,9",
+    "imdb": "8,7",
     "genres": [
       "Βιογραφική",
       "Ντοκιμαντέρ"
@@ -2972,7 +2975,7 @@
     "title": "The Hunger Games: Η Ανατολή του Θερισμού (The Hunger Games: Sunrise on the Reaping)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/the-hunger-games-anatoli-therismou-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/the-hunger-games-anatoli-therismou-120x180.jpg",
-    "imdb": "7,5",
+    "imdb": "7,4",
     "genres": [
       "Sci-Fi",
       "Δυστοπία",
@@ -4616,7 +4619,7 @@
     "title": "Φτιαγμένος για Εκείνη (Wicker)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/ftiagmenos-gia-ekeini-wicker-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/10/Wicker-120x180.jpg",
-    "imdb": "7,4",
+    "imdb": "7,3",
     "genres": [
       "Δραματική",
       "Ιστορική",
@@ -4799,7 +4802,7 @@
     "title": "Έτσι Ξαφνικά (All of a Sudden / Soudain)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/etsi-xafnika-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/10/etsi-ksafnika-120x180.jpg",
-    "imdb": "8",
+    "imdb": "7,9",
     "genres": [
       "Δραματική",
       "Ψυχολογικό Δράμα"
@@ -5044,7 +5047,7 @@
     "title": "Naza",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/naza-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/09/naza-documentary-120x180.jpg",
-    "imdb": "8,4",
+    "imdb": "8,3",
     "genres": [
       "Ντοκιμαντέρ",
       "Πολεμική"
@@ -5775,14 +5778,15 @@
     "title": "The Holiday",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/the-holiday-2006/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2020/11/The-Holiday-120x180.jpg",
-    "imdb": "6,9",
+    "imdb": "7",
     "genres": [
       "Κομεντί",
-      "Ρομαντική"
+      "Ρομαντική",
+      "Χριστουγεννιάτικες Ταινίες"
     ],
     "year": "2006",
     "description": "Δύο γυναίκες, η μία στην Αγγλία (Κέιτ Μπλάνσετ) και η άλλη στην Αμερική (Κάμερον Ντιαζ) βιώνουν το ίδιο πρόβλημα: τα αισθηματικά τους βαλτώνουν και θα είναι μόνες τα Χριστούγεννα. Αποφασίζουν να ανταλλάξουν σπίτια για τις χριστουγεννιάτικες διακοπές μέσω του διαδικτύου και τελικά θα αλλάξει όλη η ζωή τους. Η ρομαντική Ίρις (Κέιτ Γουινσλετ) θα γνωρίσει έναν μουσικό που εργάζεται στο Χόλιγουντ ενώ η νευρωτική Αμάντα (Κάμερον Ντιάζ) θα ερωτευτεί τον γοητευτικό αδερφό (Τζουντ Λο) της Ίριδας.",
-    "cast": "Τζουντ Λο, Κάμερον Ντίαζ, Κέιτ Γουίνσλετ, Τζακ Μπλακ, Ίλαϊ Γουάλας, Έντουαρτ Μπερνς, Ρούφους Σιούελ",
+    "cast": "Κάμερον Ντίαζ, Κέιτ Γουίνσλετ, Τζουντ Λο, Τζακ Μπλακ, Ίλαϊ Γουάλας, Έντουαρτ Μπερνς, Ρούφους Σιούελ, Μίφι Ινγκφιλντ, Έμμα Πρίτσαρντ, Σάρα Πάρις, Μπιλ Μέισι, Σάνιν Σοσαμον, Σέλει Μπέρνμαν, Κάθριν Χαν, Τζον Κρασίνσκι, Άλε Ο Λούφιν, Οντέτ Αναμπελ, Μπαντλ Γουίλιαμς",
     "director": "Νάνσι Μέγιερς",
     "writer": "Νάνσι Μέγιερς",
     "trailer": "https://www.youtube.com/watch?v=BDi5zH18vxU",
