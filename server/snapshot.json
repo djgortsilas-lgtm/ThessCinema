@@ -562,6 +562,76 @@
     ]
   },
   {
+    "title": "Γονική Νοημοσύνη (Sheep in the Box)",
+    "detail_url": "https://www.thessalonikiguide.gr/tainia/goniki-noimosyni-2026/",
+    "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/12/goniki-nohmosyni-120x180.jpg",
+    "imdb": "5,9",
+    "genres": [
+      "Sci-Fi",
+      "Δραματική",
+      "Φαντασίας"
+    ],
+    "year": "2026",
+    "description": "Σε ένα κοντινό μέλλον, ένας αρχιτέκτονας ο Κενσούκε και η γυναίκα του Οτόνε, που έχουν χάσει το παιδί τους, αποφασίζουν να απευθυνθούν σε μια πολυεθνική και να υιοθετήσουν ένα ανδροειδές που τού μοιάζει. Όμως, ο ρομποτικός αντικαταστάτης του γιού τους, προκύπτει πιο ανθρώπινος από όσο περίμεναν. Επίσημη Συμμετοχή – Φεστιβάλ Καννών 2026 Το σινεμά του Κορε Έντα παραμένει συνώνυμο της τρυφερότητας, όπως αποδεικνύεται και από αυτή την γλυκιά ιστορία που προσεγγίζει πολύπλευρα το ζήτημα της Τεχνητής Νοημοσύνης και προσφέρει ένα ανεκτίμητο μάθημα σε κάθε γονιό",
+    "cast": "Χαρούκα Αγιάσε, Ντάιγκο Γιαμαμότο, Ρίμου Κουβάκι, Νάνα Σεϊνό, Καν’ιτσίρο Σάτο, Χινάτα Χιιράγκι, Ακιχίρο Κακούτα, Μιν Τανάκα",
+    "director": "Χιροκάζου Κορε Έντα",
+    "writer": "Χιροκαζου Κορε Έντα",
+    "trailer": "https://www.youtube.com/watch?v=8EH3QnyaW-s",
+    "cinemas": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/"
+      }
+    ],
+    "showtimes": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/",
+        "address": "Πλατεία Αριστοτέλους 10, Θεσσαλονίκη",
+        "phone": "Τηλ. 2310 378 400",
+        "halls": [
+          {
+            "name": "Αίθουσα Ολύμπιον",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [
+                  "21:30"
+                ],
+                [
+                  "21:30"
+                ],
+                [
+                  "21:30"
+                ],
+                [
+                  "21:30"
+                ],
+                [
+                  "21:30"
+                ],
+                [
+                  "21:30"
+                ],
+                [
+                  "21:30"
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "Οβολός",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/ovolos-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/12/ovolos-120x180.jpg",
@@ -817,7 +887,38 @@
         "phone": "Τηλ. 14560 με χρέωση ανά λεπτό 0,49€ (από σταθερό) και 0,99€ (από κινητό).",
         "halls": [
           {
-            "name": "Αίθουσα 2",
+            "name": "Αίθουσα 2 (Μεταγλ.)",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [
+                  "18:20"
+                ],
+                [
+                  "18:20"
+                ],
+                [
+                  "18:20"
+                ],
+                [
+                  "18:20"
+                ],
+                [],
+                [],
+                []
+              ]
+            ]
+          },
+          {
+            "name": "Αίθουσα 2 (Υποτ.)",
             "days": [
               "Πε 10/12",
               "Πα 11/12",
@@ -842,7 +943,7 @@
             ]
           },
           {
-            "name": "Αίθουσα 6",
+            "name": "Αίθουσα 6 (Υποτ.)",
             "days": [
               "Πε 10/12",
               "Πα 11/12",
@@ -1182,16 +1283,16 @@
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
       },
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
-      },
-      {
         "name": "Δημ. Κιν. Κορδελιού - Εύοσμου",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-kordelio-evosmos/"
       },
       {
         "name": "Βακούρα",
         "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/"
+      },
+      {
+        "name": "Odeon Πλατεία",
+        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-plateia/"
       },
       {
         "name": "Village Μακεδονία Mall (Πρώην Options)",
@@ -1231,43 +1332,6 @@
                   "18:30"
                 ],
                 [],
-                [
-                  "18:30"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "(Μεταγλ.)",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [
-                  "18:30"
-                ],
-                [
-                  "16:30"
-                ],
                 [
                   "18:30"
                 ],
@@ -1340,6 +1404,41 @@
                 ],
                 [
                   "12:00"
+                ],
+                [],
+                [],
+                []
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Odeon Πλατεία",
+        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-plateia/",
+        "address": "Τσιμισκη 43, Θεσσαλονίκη",
+        "phone": "Τηλ. 14560 με χρέωση ανά λεπτό 0,49€ (από σταθερό) και 0,99€ (από κινητό).",
+        "halls": [
+          {
+            "name": "Αίθουσα 1 (Μεταγλ.)",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [],
+                [],
+                [
+                  "18:00"
+                ],
+                [
+                  "18:00"
                 ],
                 [],
                 [],
@@ -1625,35 +1724,56 @@
             ]
           }
         ]
-      },
+      }
+    ]
+  },
+  {
+    "title": "Κράτα Με (Hold onto Me)",
+    "detail_url": "https://www.thessalonikiguide.gr/tainia/krata-me-2026/",
+    "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/12/krata-me-120x180.jpg",
+    "imdb": "7",
+    "genres": [
+      "Αστυνομική",
+      "Δραματική",
+      "Ενηλικίωσης: Coming of Age"
+    ],
+    "year": "2026",
+    "description": "Όταν η εντεκάχρονη Ίρις μπλέκει με την αστυνομία, έρχεται αντιμέτωπη με τον αποξενωμένο πατέρα της, Άρη, ο οποίος έχει επιστρέψει για την κηδεία του δικού του πατέρα. Αποφασισμένη να τον γνωρισει, εισβάλλει στον απομονωμένο κόσμο του, όπου αρχίζει να ξεδιπλώνεται η εύθραυστη σχέση τους.",
+    "cast": "Χρήστος Πασσαλής, Μαρία Πέτροβα, Τζένι Σάλλο, Αουλόνα Λούπα, Αχιλλέας Γραμματικόπουλος, Λουκάς Ζήκος, Γιώργος Κυριακού, Μοχάμαντ Αλ Καντχι, Αλόνα Λούπα",
+    "director": "Μυρσίνη Αριστείδου",
+    "writer": "Μυρσίνη Αριστείδου",
+    "trailer": "https://www.youtube.com/watch?v=501q8uTXlHg",
+    "cinemas": [
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/"
+      }
+    ],
+    "showtimes": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/",
+        "address": "Πλατεία Αριστοτέλους 10, Θεσσαλονίκη",
+        "phone": "Τηλ. 2310 378 400",
         "halls": [
           {
-            "name": "(Μεταγλ.)",
+            "name": "Αίθουσα Παύλος Ζάννας (Teens Love Cinema)",
             "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
             ],
             "showtimes": [
               [
                 [],
+                [],
+                [],
                 [
-                  "18:30"
-                ],
-                [
-                  "16:30"
-                ],
-                [
-                  "18:30"
+                  "12:00"
                 ],
                 [],
                 [],
@@ -1681,11 +1801,52 @@
     "trailer": "https://www.youtube.com/watch?v=p_RffIRk5cY",
     "cinemas": [
       {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/"
+      },
+      {
         "name": "Βακούρα",
         "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/"
       }
     ],
     "showtimes": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/",
+        "address": "Πλατεία Αριστοτέλους 10, Θεσσαλονίκη",
+        "phone": "Τηλ. 2310 378 400",
+        "halls": [
+          {
+            "name": "Αίθουσα Παύλος Ζάννας",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [],
+                [
+                  "19:00"
+                ],
+                [],
+                [
+                  "19:00"
+                ],
+                [],
+                [
+                  "19:00"
+                ],
+                []
+              ]
+            ]
+          }
+        ]
+      },
       {
         "name": "Βακούρα",
         "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/",
@@ -1745,11 +1906,54 @@
     "trailer": "https://www.youtube.com/watch?v=rvq-sF9F6os",
     "cinemas": [
       {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/"
+      },
+      {
         "name": "Μακεδονικόν",
         "url": "https://www.thessalonikiguide.gr/cinemas/makedonikon/"
       }
     ],
     "showtimes": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/",
+        "address": "Πλατεία Αριστοτέλους 10, Θεσσαλονίκη",
+        "phone": "Τηλ. 2310 378 400",
+        "halls": [
+          {
+            "name": "Αίθουσα Παύλος Ζάννας",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [
+                  "19:00"
+                ],
+                [],
+                [
+                  "19:00"
+                ],
+                [],
+                [
+                  "19:00"
+                ],
+                [],
+                [
+                  "19:00"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
       {
         "name": "Μακεδονικόν",
         "url": "https://www.thessalonikiguide.gr/cinemas/makedonikon/",
@@ -1801,7 +2005,7 @@
     "title": "Βεεμωθ! (Behemoth!)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/behemoth-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/behemoth-2026-120x180.jpg",
-    "imdb": "7,1",
+    "imdb": "7,2",
     "genres": [
       "Δραματική"
     ],
@@ -1863,7 +2067,7 @@
     "title": "Άγρια Νύχτα 2 (Violent Night 2)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/agria-nyxta-2-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/Agria-nyxta-2-120x180.jpg",
-    "imdb": "6,8",
+    "imdb": "6,4",
     "genres": [
       "Δράσης",
       "Μαύρη Κωμωδία",
@@ -2087,7 +2291,9 @@
                 [
                   "00:01"
                 ],
-                []
+                [
+                  "22:00"
+                ]
               ]
             ]
           }
@@ -2327,7 +2533,7 @@
     ],
     "year": "2026",
     "description": "Τα σύμπαντα συγκρούονται και το Saga του Multiverse ξεκινά το τελευταίο της κεφάλαιο στην ταινία «Avengers: Η Άνοδος του Doctor Doom». Αγαπημένοι ήρωες από τρία διαφορετικά σύμπαντα θα βρεθούν σε μια μοιραία πορεία σύγκρουσης και τελικά θα αντιμετωπίσουν μια υπαρξιακή απειλή, διαφορετική από οτιδήποτε έχουν αντιμετωπίσει μέχρι τώρα. Η μόνη λύση, να συνεργαστούν μεταξύ τους για να νικήσουν τον καταστροφικό κίνδυνο που απειλεί τα πάντα. Αυτή η επική ταινία θέτει τα θεμέλια για το μέλλον του Κινηματογραφικού Σύμπαντος της Marvel. Ο Δρ. Ντουμ είναι το ψευδώνυμο του Βίκτορ Βέρνερ φον Ντουμ, του μονάρχη της φανταστικής ευρωπαϊκής χώρας Λατβέρια. Γιος ενός Λατβεριανού θεραπευτή και μιας Ρομά μάγισσας, ο Ντουμ είναι δεξιοτέχνης τόσο στην επιστήμη όσο και στη μαγεία, και επιδιώκει να επιβάλει τάξη στην ανθρωπότητα μέσω της παγκόσμιας κυριαρχίας, καθώς και να αποδείξει την πνευματική του υπεροχή έναντι του Μίστερ Φανταστικού —του παλιού του αντιπάλου από το πανεπιστήμιο και ηγέτη των Φανταστικών Τεσσάρων— τον οποίο κατηγορεί για την παραμόρφωσή του, αποτέλεσμα ενός εργαστηριακού ατυχήματος. Ο Ντουμ φοράει μια μεταλλική μάσκα για να κρύψει το σημαδεμένο του πρόσωπο και μια μαγικά κατασκευασμένη πανοπλία που του προσδίδει υπεράνθρωπη δύναμη, την ικανότητα πτήσης και οπλισμό υψηλής τεχνολογίας. Αν και η κύρια εμμονή του είναι οι Fantastic Four, ο Doom έχει πολεμήσει και άλλους ήρωες, όπως τον Spider-Man, τον Iron Man, τον Doctor Strange, τον Black Panther, τους X-Men και τους Avengers.",
-    "cast": "Ρόμπερτ Ντάουνι τζ., Πέντρο Πασκάλ, Βανέσα Κίρμπι, Κρις Χέιμσγουόρθ, Άντονι Μακί, Σεμπάστιαν Σταν, Έμπον Μος Μπακραχ, Σίμου Λίου, Λιούις Πούλμαν, Φλόρενς Πίου, Γουίνστον Ντιουκ, Τομ Χιντλεστον, Ρεμπέκα Ρόμτζιν, Πάτρικ Στιούαρτ, Χέιλι Άτγουελ, Άλαν Κάμιγκ, Μάιμπελ Καντένα, Κρις Έβανς",
+    "cast": "Ρόμπερτ Ντάουνι τζ., Πέντρο Πασκάλ, Βανέσα Κίρμπι, Κρις Χέιμσγουόρθ, Άντονι Μακί, Σεμπάστιαν Σταν, Έμπον Μος Μπακραχ, Σίμου Λίου, Λετίσια Ράιτ, Ντέιβιντ Χάρμπουρ, Γουάιατ Ράσελ, Λιούις Πούλμαν, Φλόρενς Πίου, Γουίνστον Ντιουκ, Τζέιμς Μαρσντεν, Τομ Χιντλεστον, Τσάνιγκ Τέιτουμ, Κέλσι Γκράμερ, Ρεμπέκα Ρόμτζιν, Πάτρικ Στιούαρτ, Πολ Ραντ, Χέιλι Άτγουελ, Άλαν Κάμιγκ, Κάθριν Νιούτον, Μέιμπελ Καντένα, Τζόζεφ Κουίν, Κρις Έβανς, Ντάνι Ραμίρεζ, Χάνα Τζον Κέιμεν, Χάιλι Στείνφιλντ, Τένοκ Χουέρτα Μέγια, Μέιμπελ Καμπένα, Ίαν Μακ Κέλεν, Ίντια Ροουζ Χέμσγουορθ, Όουεν Γουίλσον",
     "director": "Άντονι Ρούσο, Τζόι Ρούσο",
     "writer": "Στήβεν Μακ Φίλι, Μάικλ Γουόλντρον, Τζακ Κίρμπι",
     "trailer": "https://www.youtube.com/watch?v=866nxd8zpZ4",
@@ -3006,12 +3212,12 @@
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
       },
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
-      },
-      {
         "name": "Δημ. Κιν. Κορδελιού - Εύοσμου",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-kordelio-evosmos/"
+      },
+      {
+        "name": "Odeon Πλατεία",
+        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-plateia/"
       },
       {
         "name": "Village Μακεδονία Mall (Πρώην Options)",
@@ -3061,41 +3267,6 @@
         ]
       },
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "(Μεταγλ.)",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [
-                  "18:30"
-                ],
-                [
-                  "16:00"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
         "name": "Δημ. Κιν. Κορδελιού - Εύοσμου",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-kordelio-evosmos/",
         "address": "Μεγάλου Αλεξάνδρου 57, Εύοσμος",
@@ -3120,6 +3291,43 @@
                   "18:30"
                 ],
                 [],
+                [],
+                [],
+                []
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Odeon Πλατεία",
+        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-plateia/",
+        "address": "Τσιμισκη 43, Θεσσαλονίκη",
+        "phone": "Τηλ. 14560 με χρέωση ανά λεπτό 0,49€ (από σταθερό) και 0,99€ (από κινητό).",
+        "halls": [
+          {
+            "name": "Αίθουσα 4 (Μεταγλ.)",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [],
+                [
+                  "18:10"
+                ],
+                [
+                  "18:10"
+                ],
+                [
+                  "18:10"
+                ],
                 [],
                 [],
                 []
@@ -3244,41 +3452,6 @@
             ]
           }
         ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "(Μεταγλ.)",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [
-                  "18:30"
-                ],
-                [
-                  "16:00"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
       }
     ]
   },
@@ -3286,7 +3459,7 @@
     "title": "Το Σόι της Συμφοράς (Focker-in-Law)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/to-soi-tis-symforas-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/11/to-soi-tis-symforas-120x180.jpg",
-    "imdb": "6,3",
+    "imdb": "6,4",
     "genres": [
       "Κωμωδία"
     ],
@@ -3645,10 +3818,6 @@
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
       },
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
-      },
-      {
         "name": "Δημ. Κιν. Κορδελιού - Εύοσμου",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-kordelio-evosmos/"
       }
@@ -3688,39 +3857,6 @@
         ]
       },
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "(Μεταγλ.)",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "11:30"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
         "name": "Δημ. Κιν. Κορδελιού - Εύοσμου",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-kordelio-evosmos/",
         "address": "Μεγάλου Αλεξάνδρου 57, Εύοσμος",
@@ -3744,39 +3880,6 @@
                 [],
                 [
                   "15:00"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "(Μεταγλ.)",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "11:30"
                 ],
                 [],
                 [],
@@ -4232,10 +4335,6 @@
         "url": "https://www.thessalonikiguide.gr/cinemas/kolossaion/"
       },
       {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
-      },
-      {
         "name": "Βακούρα",
         "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/"
       },
@@ -4313,41 +4412,6 @@
                 [
                   "20:00"
                 ],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [
-                  "20:45"
-                ],
-                [
-                  "20:45"
-                ],
-                [],
-                [],
-                [],
                 []
               ]
             ]
@@ -4515,41 +4579,6 @@
             ]
           }
         ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [
-                  "20:45"
-                ],
-                [
-                  "20:45"
-                ],
-                [],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
       }
     ]
   },
@@ -4569,11 +4598,60 @@
     "trailer": "https://www.youtube.com/watch?v=hTHeFP0mcuk",
     "cinemas": [
       {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/"
+      },
+      {
         "name": "Μακεδονικόν",
         "url": "https://www.thessalonikiguide.gr/cinemas/makedonikon/"
       }
     ],
     "showtimes": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/",
+        "address": "Πλατεία Αριστοτέλους 10, Θεσσαλονίκη",
+        "phone": "Τηλ. 2310 378 400",
+        "halls": [
+          {
+            "name": "Αίθουσα Ολύμπιον",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [
+                  "19:00"
+                ],
+                [
+                  "19:00"
+                ],
+                [
+                  "19:00"
+                ],
+                [
+                  "19:00"
+                ],
+                [
+                  "19:00"
+                ],
+                [
+                  "19:00"
+                ],
+                [
+                  "19:00"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
       {
         "name": "Μακεδονικόν",
         "url": "https://www.thessalonikiguide.gr/cinemas/makedonikon/",
@@ -4618,6 +4696,77 @@
     ]
   },
   {
+    "title": "Ένας Άνθρωπος της Εποχής του (A Man of His Time)",
+    "detail_url": "https://www.thessalonikiguide.gr/tainia/enas-anthropos-tis-epoxis-tou-2026/",
+    "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/10/enas-anthropos-tis-epoxis-toy-120x180.jpg",
+    "imdb": "7",
+    "genres": [
+      "Βιογραφική",
+      "Δραματική",
+      "Ιστορική",
+      "Πολεμική"
+    ],
+    "year": "2026",
+    "description": "Το 1940, ο Ανρί Μαρ φθάνει στο Βισύ με το πολιτικό μανιφέστο που έχει γράψει, ελπίζοντας ότι θα βρει μια θέση στο νέο καθεστώς. Θέλει να σώσει τη Γαλλία από την κατάρρευση ή ίσως τον εαυτό του; Ένας Άνθρωπος της Εποχής του με τον σπουδαίο Σουάν Αρλό (Swann Arlaud), Βραβείο Σεναρίου Διαγωνιστικό Πρόγραμμα του Φεστιβάλ Καννών. Φεστιβάλ του Κάρλοβι Βάρι Φεστιβάλ Νέας Υόρκης, αλλά και στα Φεστιβάλ Λονδίνου, Φεστιβάλ Μπουσάν, Φεστιβάλ Βαγιαδολίδ Φεστιβάλ Θεσσαλονίκης Βραβείο Καλύτερης Ταινίας Φεστιβάλ Βρυξελλών. Βραχεία Λίστα με τις υποψηφιότητες των Βραβείων της Ευρωπαϊκής Ακαδημίας Κινηματογράφου.",
+    "cast": "Σουάν Αρλό, Σαντρίν Μπλαν, Αρπό Γκι, Ζαν Μπατίστ Μαρ, Φλοριάν Σουρί, Τσαρλς Μαρτσιάνο, Κλοντίν Φουρνιέ, Νικολάς Ανθομέ",
+    "director": "Εμανουέλ Μαρ",
+    "writer": "Εμανουέλ Μαρ, Ζουλ Λεκοστρό, Ανρί Μαρ",
+    "trailer": "https://www.youtube.com/watch?v=YvE3umA7wLY",
+    "cinemas": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/"
+      }
+    ],
+    "showtimes": [
+      {
+        "name": "Ολύμπιον",
+        "url": "https://www.thessalonikiguide.gr/cinemas/olympion/",
+        "address": "Πλατεία Αριστοτέλους 10, Θεσσαλονίκη",
+        "phone": "Τηλ. 2310 378 400",
+        "halls": [
+          {
+            "name": "Αίθουσα Παύλος Ζάννας",
+            "days": [
+              "Πε 10/12",
+              "Πα 11/12",
+              "Σα 12/12",
+              "Κυ 13/12",
+              "Δε 14/12",
+              "Τρ 15/12",
+              "Τε 16/12"
+            ],
+            "showtimes": [
+              [
+                [
+                  "21:15"
+                ],
+                [
+                  "21:15"
+                ],
+                [
+                  "21:15"
+                ],
+                [
+                  "21:15"
+                ],
+                [
+                  "21:15"
+                ],
+                [
+                  "21:15"
+                ],
+                [
+                  "21:15"
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "title": "Τα Κάλαντα του Σκρουτζ (Ebenezer)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/ta-kalanta-tou-skroutz-ebenezer-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/10/kalanta-tou-skroutz-ebenezer-120x180.jpg",
@@ -4638,10 +4787,6 @@
       {
         "name": "Κολοσσαίον",
         "url": "https://www.thessalonikiguide.gr/cinemas/kolossaion/"
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
       },
       {
         "name": "Δημ. Κιν. Νεάπολης - Συκεών",
@@ -4722,39 +4867,6 @@
               "Δε 14/12",
               "Τρ 15/12",
               "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "20:30"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
             ],
             "showtimes": [
               [
@@ -5267,39 +5379,6 @@
             ]
           }
         ]
-      },
-      {
-        "name": "Δημ. Κιν. Νεάπολης - Συκεών",
-        "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
-        "address": "Ρήγα Φεραίου και Μεγάρων, Συκιές, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 635 725, 2313 329 540",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 3/12",
-              "Πα 4/12",
-              "Σα 5/12",
-              "Κυ 6/12",
-              "Δε 7/12",
-              "Τρ 8/12",
-              "Τε 9/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "20:30"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
       }
     ]
   },
@@ -5307,7 +5386,7 @@
     "title": "Φτιαγμένος για Εκείνη (Wicker)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/ftiagmenos-gia-ekeini-wicker-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/10/Wicker-120x180.jpg",
-    "imdb": "7,3",
+    "imdb": "7,2",
     "genres": [
       "Δραματική",
       "Ιστορική",
@@ -5796,7 +5875,7 @@
     "title": "Naza",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/naza-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/09/naza-documentary-120x180.jpg",
-    "imdb": "8,3",
+    "imdb": "8,4",
     "genres": [
       "Ντοκιμαντέρ",
       "Πολεμική"
@@ -5933,110 +6012,11 @@
     "trailer": "https://www.youtube.com/watch?v=mq0gP7qfZyI",
     "cinemas": [
       {
-        "name": "Odeon Πλατεία",
-        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-plateia/"
-      },
-      {
         "name": "Cineplexx One Salonica",
         "url": "https://www.thessalonikiguide.gr/cinemas/one-salonica/"
       }
     ],
     "showtimes": [
-      {
-        "name": "Odeon Πλατεία",
-        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-plateia/",
-        "address": "Τσιμισκη 43, Θεσσαλονίκη",
-        "phone": "Τηλ. 14560 με χρέωση ανά λεπτό 0,49€ (από σταθερό) και 0,99€ (από κινητό).",
-        "halls": [
-          {
-            "name": "Αίθουσα 1 (Μεταγλ.)",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [
-                  "18:00"
-                ],
-                [
-                  "18:00"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          },
-          {
-            "name": "Αίθουσα 2 (Μεταγλ.)",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [
-                  "18:20"
-                ],
-                [
-                  "18:20"
-                ],
-                [
-                  "18:20"
-                ],
-                [
-                  "18:20"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          },
-          {
-            "name": "Αίθουσα 4 (Μεταγλ.)",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [
-                  "18:10"
-                ],
-                [
-                  "18:10"
-                ],
-                [
-                  "18:10"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
       {
         "name": "Cineplexx One Salonica",
         "url": "https://www.thessalonikiguide.gr/cinemas/one-salonica/",
@@ -6137,7 +6117,7 @@
     "title": "Στην Καρδιά του Κτήνους (Heart of the Beast)",
     "detail_url": "https://www.thessalonikiguide.gr/tainia/stin-kardia-toy-ktinous-2026/",
     "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2026/07/stin-kardia-toy-ktinous-120x180.jpg",
-    "imdb": "7,1",
+    "imdb": "7",
     "genres": [
       "Δραματική",
       "Δράσης",
@@ -6407,315 +6387,6 @@
                 ],
                 [],
                 [],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Dune: Μέρος Δεύτερο (Dune 2: Part Two)",
-    "detail_url": "https://www.thessalonikiguide.gr/tainia/dune-part-two-2024/",
-    "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2024/02/dune-part-2-120x180.jpg",
-    "imdb": "8,5",
-    "genres": [
-      "Sci-Fi",
-      "Δράσης",
-      "Περιπέτεια"
-    ],
-    "year": "2024",
-    "description": "Η ταινία Dune: Μέρος 2ο συνεχίζει την ιστορία του Πολ Ατρείδη καθώς συναντά το πεπρωμένο του, στον απόηχο της βίαιης γενοκτονίας της φυλής, του Οίκου των Ατρειδών. Η κεντρική ιστορία του Dune , έχει να κάνει με την εκμετάλλευση του ψυχεδελικού ορυκτού Spice, η χρήση του οποίου χαρίζει υπερφυσικές ικανότητες και εξορύσσεται αποκλειστικά στον πλανήτη Αράκις. Τα πρώτα λόγια της ταινίας Dune: Μέρος 2ο ανήκουν στην πριγκίπισσα Ιρουλάν. Η πριγκίπισσα Ιρουλάν, ένας νέος χαρακτήρας, τον οποίο υποδύεται η Φλόρενς Παγκ, κόρη του αυτοκράτορα, που υποδύεται ο Κρίστοφερ Γουόκεν, συνωμότησε με μια σέκτα ψυχικών μαγισσών που ονομάζονται Bene Gesserit για να εκκαθαρίσουν τη φυλή του Πολ και να παραδώσουν την εξουσία στους Harkonnens. Αν το πρώτο μέρος του Dune ήταν μια ταινία περισυλλογής, τότε το 2ο μέρος είναι γεμάτο δράση και επικές πολεμικές σκηνές, με καινούργια σκηνικά και νέες τοποθεσίες γυρισμάτων. Ο Πολ Ατρείδης και η μητέρα του Λαίδη Τζέσικα έρχονται σε επαφή με τον πολιτισμό των Fremen. Ο Πολ ανεβαίνει στην εξουσία και ηγείται των Fremen, οργανώνοντας την εξέγερσή τους εναντίον του Αυτοκράτορα Shaddam IV. Το προσωπικό ταξίδι του Πολ μέχρι να γίνει ο “Kwisatz Haderach” είναι γεμάτο δοκιμασίες και κινδύνους. Είναι στιγμές που νιώθει να έλκεται από τη “σκοτεινή πλευρά” και θα κινδυνέψει η ζωή του, καθώς ταξιδεύει για να συναντήσει τον εχθρό του. Ο Ώστιν Μπάτλερ ενσαρκώνει το αντίπαλο δέος του Πολ Ατρείδη, τον Feyd-Rautha Harkonnen, ο οποίος γίνεται ο μεγαλύτερος ανταγωνιστής στην πορεία του Πολ για την απόλυτη εξουσία. Ο σκηνοθέτης των ταινιών Dune, Ντενις Βιλνέβ, δήλωσε ότι η ταινία Dune Μέρος 2 , αποτελεί απευθείας συνέχεια της πρώτης με περισσότερη δράση και το τέλος της, είναι η βάση για μια πιθανή 3η ταινία, βασισμένη στο Dune Messiah (1969).",
-    "cast": "Τίμοθι Σαλαμέ, Ζεντάγια, Ώστιν Μπάτλερ, Ρεμπέκα Φέργκιουσον, Χαβιέ Μπαρδέμ, Τζος Μπρόλιν, Φλόρενς Παγκ, Ντειβ Μπαουτίστα, Κρίστοφερ Γουόκεν, Σάρλοτ Ράμπλιγκ, Λέα Σεντού, Στέλαν Σκαρσγκααρντ, Ρότζερ Γουάν, Σουέλια Γιακουμπ, Άλισον Χαλστεντ, Κάιτ Τένισον, Γκιουσι Μέρλι",
-    "director": "Ντενις Βιλνέβ",
-    "writer": "Ντένις Βιλνεβ, Γιον Σπαιχτς, Φρανκ Χέρμπερτ",
-    "trailer": "https://www.youtube.com/watch?v=6e_QTTsfvug",
-    "cinemas": [
-      {
-        "name": "Βακούρα",
-        "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/"
-      },
-      {
-        "name": "Village Μακεδονία Mall (Πρώην Options)",
-        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-makedonia/"
-      },
-      {
-        "name": "Village Cosmos",
-        "url": "https://www.thessalonikiguide.gr/cinemas/village-cosmos/"
-      },
-      {
-        "name": "Cineplexx One Salonica",
-        "url": "https://www.thessalonikiguide.gr/cinemas/one-salonica/"
-      }
-    ],
-    "showtimes": [
-      {
-        "name": "Βακούρα",
-        "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/",
-        "address": "Ιωάννου Μιχαήλ 8, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310233665, 2310233669",
-        "halls": [
-          {
-            "name": "Αίθουσα 1",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "12:00"
-                ],
-                [],
-                [
-                  "20:30"
-                ],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Village Μακεδονία Mall (Πρώην Options)",
-        "url": "https://www.thessalonikiguide.gr/cinemas/odeon-makedonia/",
-        "address": "Τομπάζη 15, Πυλαία, Θεσσαλονίκη",
-        "phone": "Τηλ. 210 270 4800",
-        "halls": [
-          {
-            "name": "Αίθουσα 3",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [
-                  "21:10"
-                ],
-                [],
-                [
-                  "21:10"
-                ],
-                [],
-                [
-                  "20:30"
-                ],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Village Cosmos",
-        "url": "https://www.thessalonikiguide.gr/cinemas/village-cosmos/",
-        "address": "Mediterranean Cosmos, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310487810",
-        "halls": [
-          {
-            "name": "Αίθουσα 5 Dolby Atmos",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [
-                  "21:50"
-                ],
-                [
-                  "18:20"
-                ],
-                [
-                  "21:50"
-                ],
-                [
-                  "18:20"
-                ],
-                [
-                  "21:50"
-                ],
-                [
-                  "17:00"
-                ],
-                []
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Cineplexx One Salonica",
-        "url": "https://www.thessalonikiguide.gr/cinemas/one-salonica/",
-        "address": "Γιαννιτσών 61 & Κωλέττη 34, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 515351",
-        "halls": [
-          {
-            "name": "Αίθουσα 1 IMAX",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [
-                  "21:30"
-                ],
-                [
-                  "21:30"
-                ],
-                [
-                  "21:30"
-                ],
-                [
-                  "21:30"
-                ],
-                [
-                  "21:30"
-                ],
-                [
-                  "18:15"
-                ],
-                []
-              ]
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Ρεβέκκα (Rebecca)",
-    "detail_url": "https://www.thessalonikiguide.gr/tainia/rebecca-1940/",
-    "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2023/07/rebeka-1-120x180.jpg",
-    "imdb": "8,1",
-    "genres": [
-      "Δραματική",
-      "Μυστηρίου"
-    ],
-    "year": "1945",
-    "description": "Μια νεαρή συνεσταλμένη γυναίκα, που δεν αναφέρεται ποτέ το όνομά της (Τζόαν Φοντέιν), η οποία είναι ορφανή και συνοδεύει την πλούσια δεσποτική και καυστική Αμερικανίδα κυρία Βαν Χόπερ στις διακοπές της, στο Μονακό, γνωρίζεται εκεί με τον πλούσιο αριστοκράτη και χήρο Μαξιμίλιαν “Μάξιμ” Ντε Γουίντερ (Λόρενς Ολίβιε). Η σύζυγος του Μάξιμ, Ρεβέκκα, έχει πεθάνει τον προηγούμενο χρόνο σε ατύχημα στη θάλασσα. Οι δυο τους ερωτεύονται, και όταν η εργοδότρια της αποφασίζει να φύγουν από το Μονακό, ο Μαξίμ της ζητά κάπως βεβιασμένα να παντρευτούν κι εκείνη δέχεται. Η κυρία Βαν Χόπερ την προειδοποιεί ότι ο Μάξιμ λάτρευε την πρώτη σύζυγό του και της εύχεται καλή τύχη στη νέα ζωή της.",
-    "cast": "Λόρενς Ολίβιε, Τζόαν Φοντέιν, Τζορτζ Σάντερς, Τζούντιθ Άντερσον, Νάιτζελ Μπρους, Ρέτζιναλντ Ντένι, Γκλάντυς Κούπερ, Μέλβιλ Κούπερ",
-    "director": "Άλφρεντ Χίτσκοκ",
-    "writer": "Ρόμπερτ Σέργουντ, Τζόαν Χάρισον",
-    "trailer": "https://www.youtube.com/watch?v=7a3tRl8wwNo",
-    "cinemas": [
-      {
-        "name": "Μακεδονικόν",
-        "url": "https://www.thessalonikiguide.gr/cinemas/makedonikon/"
-      }
-    ],
-    "showtimes": [
-      {
-        "name": "Μακεδονικόν",
-        "url": "https://www.thessalonikiguide.gr/cinemas/makedonikon/",
-        "address": "Φιλικής Εταιρείας 44, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 261727",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "14:30"
-                ],
-                [],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Delicieux: Το Πρώτο Εστιατόριο",
-    "detail_url": "https://www.thessalonikiguide.gr/tainia/delicieux-2021/",
-    "poster": "https://www.thessalonikiguide.gr/wp-content/uploads/2022/12/DELICUS-120x180.jpg",
-    "imdb": "7,0",
-    "genres": [
-      "Δραματική",
-      "Κωμωδία"
-    ],
-    "year": "2021",
-    "description": "Γαλλία, 1789, λίγο πριν την Επανάσταση. Ένας σεφ που έχει απολυθεί από τον αφέντη του βρίσκει τη δύναμη να απελευθερωθεί από το να είναι υπηρέτης για να ανοίξει το πρώτο εστιατόριο.",
-    "cast": "Γκρέγκορι Γκαντεμπουά, Ισαμπέλ Καρέ, Μπέναζαμιν Λαβερνέ",
-    "director": "Ερίκ Μπεσνάρ",
-    "writer": "Ερίκ Μπεσνάρ",
-    "trailer": "https://www.youtube.com/watch?v=AnwtTIeaXqA",
-    "cinemas": [
-      {
-        "name": "Σινεμά Αθήναιον",
-        "url": "https://www.thessalonikiguide.gr/cinemas/athinaion/"
-      }
-    ],
-    "showtimes": [
-      {
-        "name": "Σινεμά Αθήναιον",
-        "url": "https://www.thessalonikiguide.gr/cinemas/athinaion/",
-        "address": "Λεωφόρος Βασιλίσσης Όλγας 35",
-        "phone": "Τηλ. 6906467283",
-        "halls": [
-          {
-            "name": "Ciné Français – Αφιέρωμα στον Γαλλικό Κινηματογράφο",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [
-                  "19:00"
-                ],
                 [],
                 [],
                 []
