@@ -3703,48 +3703,11 @@
     "trailer": "https://www.youtube.com/watch?v=GIb2qmXd32s",
     "cinemas": [
       {
-        "name": "Κολοσσαίον",
-        "url": "https://www.thessalonikiguide.gr/cinemas/kolossaion/"
-      },
-      {
         "name": "Βακούρα",
         "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/"
       }
     ],
     "showtimes": [
-      {
-        "name": "Κολοσσαίον",
-        "url": "https://www.thessalonikiguide.gr/cinemas/kolossaion/",
-        "address": "Βασιλίσσης Όλγας 150, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 834996",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [],
-                [],
-                [
-                  "17:15"
-                ],
-                []
-              ]
-            ]
-          }
-        ]
-      },
       {
         "name": "Βακούρα",
         "url": "https://www.thessalonikiguide.gr/cinemas/vakoura/",
@@ -4409,9 +4372,7 @@
                 [
                   "20:00"
                 ],
-                [
-                  "20:00"
-                ],
+                [],
                 []
               ]
             ]
@@ -4785,10 +4746,6 @@
     "trailer": "https://www.youtube.com/watch?v=ts0UZ0tNw8M",
     "cinemas": [
       {
-        "name": "Κολοσσαίον",
-        "url": "https://www.thessalonikiguide.gr/cinemas/kolossaion/"
-      },
-      {
         "name": "Δημ. Κιν. Νεάπολης - Συκεών",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/"
       },
@@ -4818,39 +4775,6 @@
       }
     ],
     "showtimes": [
-      {
-        "name": "Κολοσσαίον",
-        "url": "https://www.thessalonikiguide.gr/cinemas/kolossaion/",
-        "address": "Βασιλίσσης Όλγας 150, Θεσσαλονίκη",
-        "phone": "Τηλ. 2310 834996",
-        "halls": [
-          {
-            "name": "Αίθουσα",
-            "days": [
-              "Πε 10/12",
-              "Πα 11/12",
-              "Σα 12/12",
-              "Κυ 13/12",
-              "Δε 14/12",
-              "Τρ 15/12",
-              "Τε 16/12"
-            ],
-            "showtimes": [
-              [
-                [],
-                [],
-                [],
-                [],
-                [
-                  "18:00"
-                ],
-                [],
-                []
-              ]
-            ]
-          }
-        ]
-      },
       {
         "name": "Δημ. Κιν. Νεάπολης - Συκεών",
         "url": "https://www.thessalonikiguide.gr/cinemas/dimotiko-cinema-neapolis-sykeon/",
@@ -6293,9 +6217,7 @@
                 [
                   "15:00"
                 ],
-                [
-                  "22:00"
-                ],
+                [],
                 [],
                 []
               ]
